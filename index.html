@@ -176,6 +176,12 @@
    gtag('js', new Date());
  
    gtag('config', 'G-83PGR2QKZ6');
+   if (document.referrer) {
+   gtag('event', 'custom_referrer', {
+     'full_referrer_url': document.referrer
+   });
+   }
+
  </script>
  <body>
     <div class="title-box">
@@ -193,7 +199,7 @@
   <a class="button" href="./ragdollarchers.htm"><span class="badge badge-hot">HOT</span>Play Ragdoll Archers!</a>
   <a class="button" href="./newgames/drivemad.htm"><span class="badge badge-hot">HOT</span>Play Drive Mad!</a>
   <a class="button" href="./motox3mwinter.html"><span class="badge badge-new">NEW</span>Play Moto X3M!</a>
-  <a class="button" href="./newgames/sandboxels-main/index.html">Play Sandboxels!</a>
+  <a class="button" href="./newgames/sandboxels-main/index.html"><span class="badge badge-hot">HOT</span>Play Sandboxels!</a>
   <a class="button" href="./1_12.html">Play Eaglercraft 1.12!</a>
   <a class="button" href="./1_8.html">Play Eaglercraft 1.8!</a>
   <a class="button" href="./eaglercraft26-2.html">Play Eaglercraft 26.2!</a>
@@ -241,6 +247,32 @@
 <p style="text-align: center; color: #ffffff; font-family: sans-serif; font-size: 14px; margin: 16px 0;">
   PolyTrack created by <a href="https://itch.io" target="_blank" rel="noopener" style="color: #4da6ff;">Kodub</a>
 </p>
+<button id="shareBtn" onclick="copySiteLink()" style="padding: 8px 14px; border-radius: 6px; border: none; background: #2563eb; color: white; font-weight: bold; cursor: pointer;">
+  Share Site
+</button>
+
+<script>
+function copySiteLink() {
+  const btn = document.getElementById('shareBtn');
+  const cleanUrl = "https" + "://crashvqurt." + "github.io" + "/the";
+  
+  navigator.clipboard.writeText(cleanUrl).then(() => {
+    btn.innerText = 'Link Copied!';
+    btn.style.background = '#16a34a';
+    
+    // Optional: Track shares in your Google Analytics
+    if (typeof gtag === 'function') {
+      gtag('event', 'share_link_copied');
+    }
+
+    setTimeout(() => {
+      btn.innerText = 'Share Site';
+      btn.style.background = '#2563eb';
+    }, 2000);
+  });
+}
+</script>
+
 
     <script>
         function filterGames() {
