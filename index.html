@@ -17,22 +17,26 @@
 
     <style>
       .title-box{
-       background: #22D3EE;
-       background: linear-gradient(10deg, rgba(34, 211, 238, 0.8) 0%, rgb(0, 72, 255) 100%);
-       padding-bottom: 2.5cm;
-       margin: 0cm;
+       background: linear-gradient(10deg, rgba(34, 211, 238, 0.23) 0%, rgba(0, 72, 255, 0.192) 100%);
+       padding: 0.5cm;
+       margin-left: 25%;
+       margin-right: 25%;
        border-radius: 25px;
-       background-color: #3498db;
        box-shadow: inset 0 0 20px 10px #ffffffa1;
-       border-color: black;
-       border-width: 1px;
+       border-color: rgba(255, 255, 255, 0.4);
+       border-width: 2.5px;
        border-style: solid;
+       display: flex;
+       flex-direction: column;
+       justify-content: center;
+       align-items: center;
+       text-align: center;
       }
 
 
       h1{
         margin-top: 0;
-        padding-top: 2.5cm;
+        padding-top: 0.5cm;
         text-align: center;
         color: white;
         font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
@@ -116,7 +120,6 @@
             font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
         }
 
-        /* Change placeholder text color to be visible */
         #searchBar::placeholder {
             color: rgba(255, 255, 255, 0.7);
         }
@@ -133,6 +136,35 @@
          align-items: center;
          justify-content: center;
         }
+
+        .button {
+         position: relative;
+        }
+
+        .badge {
+          position: absolute;
+          top: -8px;
+          left: -6px;
+          padding: 2px 6px;
+          font-size: 10px;
+          font-weight: 800;
+          line-height: 1;
+          color: #ffffff;
+          border-radius: 5px;
+          text-transform: uppercase;
+          letter-spacing: 0.5px;
+          pointer-events: none;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+          z-index: 2;
+        }
+
+.badge-hot {
+  background: linear-gradient(135deg, #ff4500, #e11d48);
+}
+
+.badge-new {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
 
     </style>
  </head>
@@ -152,8 +184,15 @@
     <div class="search-container">
       <input type="text" id="searchBar" onkeyup="filterGames()" placeholder="Search for a game...">
     </div>
+    <div id="recentSection" style="display: none; margin-bottom: 20px;">
+     <h3 style="margin: 0 0 10px 0; font-size: 16px; letter-spacing: 0.5px; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color: white; background: rgba(0, 0, 0, 0.3); padding: 10px; width: 25%; border-radius: 15px; border-style: solid; border-width: 2px; border-color: rgba(255, 255, 255, 0.4); text-align: center;">Recently Played</h3>
+     <div class="container" id="recentGrid"></div>
+    </div>
 
     <div class="container" id="gamesGrid">
+  <a class="button" href="./ragdollarchers.htm"><span class="badge badge-hot">HOT</span>Play Ragdoll Archers!</a>
+  <a class="button" href="./newgames/drivemad.htm"><span class="badge badge-hot">HOT</span>Play Drive Mad!</a>
+  <a class="button" href="./motox3mwinter.html"><span class="badge badge-new">NEW</span>Play Moto X3M!</a>
   <a class="button" href="./newgames/sandboxels-main/index.html">Play Sandboxels!</a>
   <a class="button" href="./1_12.html">Play Eaglercraft 1.12!</a>
   <a class="button" href="./1_8.html">Play Eaglercraft 1.8!</a>
@@ -163,7 +202,6 @@
   <a class="button" href="./polytrack.html">Play Polytrack!</a>
   <a class="button" href="./poorbunny.html">Play poorbunny!</a>
   <a class="button" href="./pou.html">Play pou!</a>
-  <a class="button" href="./ragdollarchers.htm">Play Ragdoll Archers!</a>
   <a class="button" href="./ragdollhit.html">Play Ragdoll Hit!</a>
   <a class="button" href="./ragdollsoccer.html">Play Ragdoll Football!</a>
   <a class="button" href="./redball4vol1.html">Play RedBall4 Volume 1!</a>
@@ -177,7 +215,7 @@
   <a class="button" href="./territorialio.html">Play Territorial.io!</a>
   <a class="button" href="./theimpossiblequiz.html">Play The Impossible Quiz!</a>
   <a class="button" href="./theimpossiblequiz2.html">Play The Impossible Quiz 2!</a>
-  <a class="button" href="./thereisnogame.html">Play The There is no game!</a>
+  <a class="button" href="./thereisnogame.html">Play There is no game!</a>
   <a class="button" href="./tunnelrush.html">Play Tunnel rush!</a>
   <a class="button" href="./newgames/badpiggies.html">Play Bad Piggies!</a>
   <a class="button" href="./newgames/basketrandom.html">Play Basket Random!</a>
@@ -188,7 +226,6 @@
   <a class="button" href="./newgames/crazycars.html">Play Crazy Cars!</a>
   <a class="button" href="./newgames/crazycattle3D.html">Play Crazy Cattle 3D!</a>
   <a class="button" href="./newgames/driftboss.htm">Play Drift Boss!</a>
-  <a class="button" href="./newgames/drivemad.htm">Play Drive Mad!</a>
   <a class="button" href="./newgames/ducklife.html">Play Duck life 1!</a>
   <a class="button" href="./newgames/ducklife2.html">Play Duck life 2!</a>
   <a class="button" href="./newgames/ducklife3.html">Play Duck life 3!</a>
@@ -227,6 +264,54 @@
             }
         }
     </script>
- 
+    <script>
+  (function () {
+    const STORAGE_KEY = "crashvqurt_recent_games";
+    const MAX_RECENT = 3;
+    const recentSection = document.getElementById("recentSection");
+    const recentGrid = document.getElementById("recentGrid");
+    const mainButtons = document.querySelectorAll("#gamesGrid a.button");
+
+    function renderRecent() {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      if (saved.length === 0) {
+        recentSection.style.display = "none";
+        return;
+      }
+
+      recentGrid.innerHTML = "";
+      saved.forEach((game) => {
+        const link = document.createElement("a");
+        link.className = "button";
+        link.href = game.href;
+        link.textContent = game.title;
+        recentGrid.appendChild(link);
+      });
+
+      recentSection.style.display = "block";
+    }
+
+    mainButtons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        // Clone the button and remove any HOT/NEW badge text so the title stays clean
+        const clone = btn.cloneNode(true);
+        clone.querySelectorAll(".badge").forEach((b) => b.remove());
+        const cleanTitle = clone.textContent.trim();
+        const href = btn.getAttribute("href");
+
+        let saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+        // Remove if already in list so it moves to the front
+        saved = saved.filter((item) => item.href !== href);
+        saved.unshift({ title: cleanTitle, href: href });
+        saved = saved.slice(0, MAX_RECENT);
+
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+      });
+    });
+
+    renderRecent();
+  })();
+</script>
+
 
 </body></html>
