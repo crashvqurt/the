@@ -300,7 +300,11 @@ script.onload = function() {window.plooky = true;}
     letmeeatthislime()
     
   </script>
-
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('/sw.js');
+  }
+</script>
 </body>
 
 </html>
