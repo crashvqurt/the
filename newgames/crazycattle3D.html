@@ -526,6 +526,11 @@ const engine = new Engine(GODOT_CONFIG);
  
 
 
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../sw.js');
+  }
+</script>
 </body>
 </html>
 

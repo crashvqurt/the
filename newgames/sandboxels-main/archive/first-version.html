@@ -229,6 +229,11 @@
     <canvas id="game" width="800" height="600" oncontextmenu="return false;">
         Your browser does not support the HTML5 canvas tag.
     </canvas>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../../../sw.js');
+  }
+</script>
 </body>
 
 </html>

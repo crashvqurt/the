@@ -324,3 +324,8 @@ document.write("<Module>\r\n    <ModulePrefs title=\"Google.com\" \/>\r\n    <Co
 document.close()
 });
 </script>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../sw.js');
+  }
+</script>

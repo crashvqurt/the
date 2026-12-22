@@ -292,5 +292,10 @@ if (original.includes("Deer%20Skelteon%7CDeerHop")) {return blobUrlss["Deer%20Sk
   });
 </script>
 
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../sw.js');
+  }
+</script>
 </body>
 </html>

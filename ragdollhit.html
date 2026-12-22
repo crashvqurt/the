@@ -218,4 +218,9 @@ document.write("<!DOCTYPE html>\r\n<html>\r\n<head>
 
 document.close()
 });
-</script></html>
+</script><script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
+</script>
+</html>

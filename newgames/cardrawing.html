@@ -338,3 +338,8 @@ var gameInstance = UnityLoader.instantiate("gameContainer", "https://classroom.g
 
 
 <div class="webgl-content"> <div id="gameContainer" style="width: 100vw; height: 100vh"></div> </div>
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../sw.js');
+  }
+</script>

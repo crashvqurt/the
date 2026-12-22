@@ -21533,6 +21533,11 @@ if (document.referrer && document.referrer.indexOf("r74n.") === -1) {
 	gtag('config', 'UA-93720349-9');
 </script>
 
+<script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../../sw.js');
+  }
+</script>
 </body>
 
 </html>

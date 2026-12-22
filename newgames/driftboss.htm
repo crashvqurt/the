@@ -106547,4 +106547,9 @@ ig.module("game.main").requires("impact.game", "plugins.patches.user-agent-patch
 
 
 <script>gadgets.util.runOnLoadHandlers();</script><script>window.google.csi.tickDl();
-</script></body></html>
+</script><script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('../sw.js');
+  }
+</script>
+</body></html>

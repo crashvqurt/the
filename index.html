@@ -1,6 +1,5 @@
-
 <html>
-    <head>
+  <head>
     <link rel="icon" type="image/svg+xml" href="https://crashvqurt.github.io/the/logo.svg">
     <!-- For Google Search results (PNG or ICO fallback) -->
     <link rel="icon" type="image/png" sizes="192x192" href="https://crashvqurt.github.io/the/logo.png">
@@ -8,7 +7,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crashvqurt - Free Browser Games With Zero Ads</title>
-    <meta name="description" content="Play 40+ fast HTML5 browser games like Ragdoll Football, Slope, Sandboxels, and 2048 on Crashvqurt. 100% free, instant loading, and zero ads.">
+    <meta name="description" content="Play free HTML5 browser games like Ragdoll Archers, Slope, Sandboxels Demo, and 2048 on Crashvqurt. Instant loading, no downloads, and zero ads.">
     <link rel="canonical" href="https://crashvqurt.github.io/the/games.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Crashvqurt">
@@ -18,25 +17,24 @@
     <meta property="og:image" content="https://crashvqurt.github.io/the/logo.svg">
 
     <style>
-      .title-box{
-       background: linear-gradient(10deg, rgba(34, 211, 238, 0.23) 0%, rgba(0, 72, 255, 0.192) 100%);
-       padding: 0.5cm;
-       margin-left: 25%;
-       margin-right: 25%;
-       border-radius: 25px;
-       box-shadow: inset 0 0 20px 10px #ffffffa1;
-       border-color: rgba(255, 255, 255, 0.4);
-       border-width: 2.5px;
-       border-style: solid;
-       display: flex;
-       flex-direction: column;
-       justify-content: center;
-       align-items: center;
-       text-align: center;
+      .title-box {
+        background: linear-gradient(10deg, rgba(34, 211, 238, 0.23) 0%, rgba(0, 72, 255, 0.192) 100%);
+        padding: 0.5cm;
+        margin-left: 25%;
+        margin-right: 25%;
+        border-radius: 25px;
+        box-shadow: inset 0 0 20px 10px #ffffffa1;
+        border-color: rgba(255, 255, 255, 0.4);
+        border-width: 2.5px;
+        border-style: solid;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
       }
 
-
-      h1{
+      h1 {
         margin-top: 0;
         padding-top: 0.5cm;
         text-align: center;
@@ -44,308 +42,332 @@
         font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
       }
 
-
       body {
-         background-image: url("cat.webp");
-         background-size: cover;
-         background-position: 50% 25%;
-         backdrop-filter: blur(2px); 
-         -webkit-backdrop-filter: blur(2px);
-         /*fixed the background having a mental breakdown when searching*/
-         background-attachment: fixed;
-         background-repeat: no-repeat;
-         min-height: 100vh;
+        background-image: url("cat.webp");
+        background-size: cover;
+        background-position: 50% 25%;
+        /*fixed the background having a mental breakdown when searching*/
+        background-attachment: fixed;
+        background-repeat: no-repeat;
+        min-height: 100vh;
       }
 
       .container {
-         display: grid;
-         grid-template-columns: auto auto auto;
-         padding: 10px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        padding: 10px;
       }
 
-      .button { 
-            border: 2px solid rgba(255, 255, 255, 0.4); 
-            background: rgba(0, 0, 0, 0.25); 
-            padding: 15px 20px; 
-            font-size: 18px; 
-            font-weight: bold; 
-            color: #ffffff;
-            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
-            text-align: center; 
-            border-radius: 16px; 
-            cursor: pointer;
-            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); 
-            backdrop-filter: blur(10px); 
-            -webkit-backdrop-filter: blur(10px); 
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            margin: 10px;
-            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-        }
+      .button {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        /* Stacks the image on top of the title */
+        align-items: center;
+        justify-content: flex-start;
+        text-decoration: none;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        background-color: rgba(15, 23, 42, 0.7);
+        padding: 10px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #ffffff;
+        text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+        text-align: center;
+        border-radius: 16px;
+        cursor: pointer;
+        margin: 10px;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        transition: transform 0.2s cubic-bezier(0.25, 0.8, 0.25, 1), background-color 0.2s ease, border-color 0.2s ease;
+        will-change: transform;
+      }
 
-        .button:hover { 
-            transform: translateY(-5px); 
-            background: rgba(0, 0, 0, 0.5);
-            border-color: rgba(255, 255, 255, 0.7);
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); 
-        }
+      .button:hover {
+        transform: translateY(-4px);
+        background-color: rgba(15, 23, 42, 0.9);
+        border-color: rgba(255, 255, 255, 0.85);
+      }
 
-        .button:active {
-            transform: translateY(-1px);
-            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2); 
-        }
+      .button:active {
+        transform: translateY(-1px);
+      }
 
+      /* Styles the thumbnail inside the card */
+      .button img {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        /* Keeps all cards the exact same height */
+        object-fit: cover;
+        /* Prevents images from stretching or squishing */
+        border-radius: 16px;
+        margin-bottom: 10px;
+        background-color: #1e293b;
+        /* Placeholder color while image loads */
+      }
 
-
+      .button img.icon {
+        object-fit: contain;
+        padding: 20px;
+        box-sizing: border-box;
+      }
 
       .search-container {
-            max-width: 500px;
-            margin: 20px auto 40px auto;
-            display: flex;
-            justify-content: center;
-        }
+        max-width: 500px;
+        margin: 20px auto 40px auto;
+        display: flex;
+        justify-content: center;
+      }
 
-        /* Modern styled search input */
-        #searchBar {
-            width: 100%;
-            padding: 15px 20px;
-            font-size: 18px;
-            font-weight: bold;
-            border: 2px solid rgba(255, 255, 255, 0.4);
-            background: rgba(0, 0, 0, 0.2);
-            border-radius: 30px;
-            color: white;
-            outline: none;
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-            transition: all 0.3s ease;
-            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-        }
+      /* Modern styled search input */
+      #searchBar {
+        width: 100%;
+        padding: 15px 20px;
+        font-size: 18px;
+        font-weight: bold;
+        border: 2px solid rgba(255, 255, 255, 0.4);
+        background: rgba(0, 0, 0, 0.2);
+        border-radius: 30px;
+        color: white;
+        outline: none;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+      }
 
-        #searchBar::placeholder {
-            color: rgba(255, 255, 255, 0.7);
-        }
+      #searchBar::placeholder {
+        color: rgba(255, 255, 255, 0.7);
+      }
 
-        #searchBar:focus {
-            background: rgba(0, 0, 0, 0.3);
-            border-color: rgba(255, 255, 255, 0.8);
-            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
-        }
+      #searchBar:focus {
+        background: rgba(0, 0, 0, 0.3);
+        border-color: rgba(255, 255, 255, 0.8);
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+      }
 
-        .button {
-         text-decoration: none;
-         display: flex;
-         align-items: center;
-         justify-content: center;
-        }
+      .button {
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
 
-        .button {
-         position: relative;
-        }
+      .button {
+        position: relative;
+      }
 
-        .badge {
-          position: absolute;
-          top: -8px;
-          left: -6px;
-          padding: 2px 6px;
-          font-size: 10px;
-          font-weight: 800;
-          line-height: 1;
-          color: #ffffff;
-          border-radius: 5px;
-          text-transform: uppercase;
-          letter-spacing: 0.5px;
-          pointer-events: none;
-          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
-          z-index: 2;
-        }
+      .badge {
+        position: absolute;
+        top: -8px;
+        left: -6px;
+        padding: 2px 6px;
+        font-size: 10px;
+        font-weight: 800;
+        line-height: 1;
+        color: #ffffff;
+        border-radius: 5px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        pointer-events: none;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+        z-index: 2;
+      }
 
-.badge-hot {
-  background: linear-gradient(135deg, #ff4500, #e11d48);
-}
+      .badge-hot {
+        background: linear-gradient(135deg, #ff4500, #e11d48);
+      }
 
-.badge-new {
-  background: linear-gradient(135deg, #10b981, #059669);
-}
-
+      .badge-new {
+        background: linear-gradient(135deg, #10b981, #059669);
+      }
     </style>
- </head>
- <!-- Google tag (gtag.js) -->
- <script async src="https://www.googletagmanager.com/gtag/js?id=G-83PGR2QKZ6"></script>
- <script>
-  window.dataLayer = window.dataLayer || [];
-   function gtag(){dataLayer.push(arguments);}
-   gtag('js', new Date());
- 
-   gtag('config', 'G-83PGR2QKZ6');
-   if (document.referrer) {
-   gtag('event', 'custom_referrer', {
-     'full_referrer_url': document.referrer
-   });
-   }
+  </head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-83PGR2QKZ6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
 
- </script>
- <body>
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-83PGR2QKZ6');
+    if (document.referrer) {
+      gtag('event', 'custom_referrer', {
+        'full_referrer_url': document.referrer
+      });
+    }
+  </script>
+  <body>
     <div class="title-box">
-     <h1>Crashvqurt. Unblocked games for free!</h1>
+      <h1>Crashvqurt. Unblocked games for free!</h1>
     </div>
     <div class="search-container">
       <input type="text" id="searchBar" onkeyup="filterGames()" placeholder="Search for a game...">
     </div>
     <div id="recentSection" style="display: none; margin-bottom: 20px;">
-     <h3 style="margin: 0 0 10px 0; font-size: 16px; letter-spacing: 0.5px; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color: white; background: rgba(0, 0, 0, 0.3); padding: 10px; width: 25%; border-radius: 15px; border-style: solid; border-width: 2px; border-color: rgba(255, 255, 255, 0.4); text-align: center;">Recently Played</h3>
-     <div class="container" id="recentGrid"></div>
+      <h3 style="margin: 0 0 10px 0; font-size: 16px; letter-spacing: 0.5px; font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif; color: white; background: rgba(0, 0, 0, 0.3); padding: 10px; width: 25%; border-radius: 15px; border-style: solid; border-width: 2px; border-color: rgba(255, 255, 255, 0.4); text-align: center;">Recently Played</h3>
+      <div class="container" id="recentGrid"></div>
     </div>
 
     <div class="container" id="gamesGrid">
-  <a class="button" href="./ragdollarchers.htm"><span class="badge badge-hot">HOT</span>Play Ragdoll Archers!</a>
-  <a class="button" href="./newgames/drivemad.htm"><span class="badge badge-hot">HOT</span>Play Drive Mad!</a>
-  <a class="button" href="./motox3mwinter.html"><span class="badge badge-new">NEW</span>Play Moto X3M!</a>
-  <a class="button" href="./newgames/sandboxels-main/index.html"><span class="badge badge-hot">HOT</span>Play Sandboxels!</a>
-  <a class="button" href="./1_12.html">Play Eaglercraft 1.12!</a>
-  <a class="button" href="./1_8.html">Play Eaglercraft 1.8!</a>
-  <a class="button" href="./eaglercraft26-2.html">Play Eaglercraft 26.2!</a>
-  <a class="button" href="./Subway-Surfers-main/index.html">Play Subway Surfers!</a>
-  <a class="button" href="./paperio2.htm">Play Paper.io 2!</a>
-  <a class="button" href="./polytrack.html">Play Polytrack!</a>
-  <a class="button" href="./poorbunny.html">Play poorbunny!</a>
-  <a class="button" href="./pou.html">Play pou!</a>
-  <a class="button" href="./ragdollhit.html">Play Ragdoll Hit!</a>
-  <a class="button" href="./ragdollsoccer.html">Play Ragdoll Football!</a>
-  <a class="button" href="./redball4vol1.html">Play RedBall4 Volume 1!</a>
-  <a class="button" href="./redball4vol2.html">Play RedBall4 Volume 2!</a>
-  <a class="button" href="./slope.html">Play Slope!</a>
-  <a class="button" href="./slope2player.html">Play Slope 2 Player!</a>
-  <a class="button" href="./slowroads.html">Play SlowRoads!</a>
-  <a class="button" href="./snowballio.html">Play SnowBall.io!</a>
-  <a class="button" href="./stickfighter.html">Play Stick Fighter!</a>
-  <a class="button" href="./tag.html">Play Tag!</a>
-  <a class="button" href="./territorialio.html">Play Territorial.io!</a>
-  <a class="button" href="./theimpossiblequiz.html">Play The Impossible Quiz!</a>
-  <a class="button" href="./theimpossiblequiz2.html">Play The Impossible Quiz 2!</a>
-  <a class="button" href="./thereisnogame.html">Play There is no game!</a>
-  <a class="button" href="./tunnelrush.html">Play Tunnel rush!</a>
-  <a class="button" href="./newgames/badpiggies.html">Play Bad Piggies!</a>
-  <a class="button" href="./newgames/basketrandom.html">Play Basket Random!</a>
-  <a class="button" href="./newgames/bloxorz.html">Play Bloxorz!</a>
-  <a class="button" href="./newgames/bouncymotors.html">Play Bouncy Motors!</a>
-  <a class="button" href="./newgames/boxingrandom.htm">Play Boxing Random!</a>
-  <a class="button" href="./newgames/cardrawing.html">Play Car Drawing!</a>
-  <a class="button" href="./newgames/crazycars.html">Play Crazy Cars!</a>
-  <a class="button" href="./newgames/crazycattle3D.html">Play Crazy Cattle 3D!</a>
-  <a class="button" href="./newgames/driftboss.htm">Play Drift Boss!</a>
-  <a class="button" href="./newgames/ducklife.html">Play Duck life 1!</a>
-  <a class="button" href="./newgames/ducklife2.html">Play Duck life 2!</a>
-  <a class="button" href="./newgames/ducklife3.html">Play Duck life 3!</a>
-  <a class="button" href="./newgames/ducklife4.html">Play Duck life 4!</a>
-  <a class="button" href="./newgames/ducklife5.html">Play Duck life 5!</a>
-  <a class="button" href="./newgames/plonky.html">Play Plonky!</a>
-  <a class="button" href="./2048/index.html">Play 2048!</a>
-  <a class="button" href="./hextris-gh-pages/index.html">Play Hextris!</a>
-  <a class="button" href="./blockysnakes.html">Play Blocky Snakes!</a>
-  <a class="button" href="./fruitninja.html">Play Fruit Ninja!</a>
+      <a class="button" href="./unpacked_ragdoll/index.html"><span class="badge badge-hot">HOT</span><img src="./thumbnails/ragdoll-archers.png" alt="Ragdoll Archers" width="320" height="180" loading="lazy"><span>Play Ragdoll Archers!</span></a>
+      <a class="button" href="./newgames/drivemad.htm"><span class="badge badge-hot">HOT</span><img src="./thumbnails/drive-mad.png" alt="Drive Mad" width="320" height="180" loading="lazy"><span>Play Drive Mad!</span></a>
+      <a class="button" href="./motox3mwinter.html"><span class="badge badge-new">NEW</span><img src="./thumbnails/moto-x3m.jpeg" alt="Moto X3M" width="320" height="180" loading="lazy"><span>Play Moto X3M!</span></a>
+      <a class="button" href="./sandboxels-demo/index.html"><span class="badge badge-hot">HOT</span><img class="icon" src="./thumbnails/sandboxels-demo.png" alt="Sandboxels Demo" width="320" height="180" loading="lazy"><span>Play Sandboxels Demo!</span></a>
+      <a class="button" href="./Subway-Surfers-main/index.html"><img src="./thumbnails/subway-surfers.png" alt="Subway Surfers" width="320" height="180" loading="lazy"><span>Play Subway Surfers!</span></a>
+      <a class="button" href="./paperio2.htm"><img src="./thumbnails/paper-io-2.jpg" alt="Paper.io 2" width="320" height="180" loading="lazy"><span>Play Paper.io 2!</span></a>
+      <a class="button" href="./polytrack.html"><img src="./thumbnails/polytrack.jpg" alt="Polytrack" width="320" height="180" loading="lazy"><span>Play Polytrack!</span></a>
+      <a class="button" href="./poorbunny.html"><img src="./thumbnails/poor-bunny.png" alt="Poor Bunny" width="320" height="180" loading="lazy"><span>Play poorbunny!</span></a>
+      <a class="button" href="./pou.html"><img src="./thumbnails/pou.png" alt="Pou" width="320" height="180" loading="lazy"><span>Play pou!</span></a>
+      <a class="button" href="./ragdollhit.html"><img src="./thumbnails/ragdoll-hit.png" alt="Ragdoll Hit" width="320" height="180" loading="lazy"><span>Play Ragdoll Hit!</span></a>
+      <a class="button" href="./ragdollsoccer.html"><img src="./thumbnails/ragdoll-soccer.webp" alt="Ragdoll Soccer" width="320" height="180" loading="lazy"><span>Play Ragdoll Soccer!</span></a>
+      <a class="button" href="./redball4vol1.html"><img src="./thumbnails/redball4-vol1.jpg" alt="RedBall4 Volume 1" width="320" height="180" loading="lazy"><span>Play RedBall4 Volume 1!</span></a>
+      <a class="button" href="./redball4vol2.html"><img src="./thumbnails/redball4-vol2.jpg" alt="RedBall4 Volume 2" width="320" height="180" loading="lazy"><span>Play RedBall4 Volume 2!</span></a>
+      <a class="button" href="./slope.html"><img src="./thumbnails/slope.jpg" alt="Slope" width="320" height="180" loading="lazy"><span>Play Slope!</span></a>
+      <a class="button" href="./slope2player.html"><img src="./thumbnails/slope-2-player.jpg" alt="Slope 2 Player" width="320" height="180" loading="lazy"><span>Play Slope 2 Player!</span></a>
+      <a class="button" href="./slowroads.html"><img class="icon" src="./thumbnails/slowroads.png" alt="SlowRoads" width="320" height="180" loading="lazy"><span>Play SlowRoads!</span></a>
+      <a class="button" href="./snowballio.html"><img class="icon" src="./thumbnails/snowballio.png" alt="SnowBall.io" width="320" height="180" loading="lazy"><span>Play SnowBall.io!</span></a>
+      <a class="button" href="./stickfighter.html"><img class="icon" src="./thumbnails/stick-fighter.png" alt="Stick Fighter" width="320" height="180" loading="lazy"><span>Play Stick Fighter!</span></a>
+      <a class="button" href="./tag.html"><img class="icon" src="./thumbnails/tag.jpg" alt="Tag" width="320" height="180" loading="lazy"><span>Play Tag!</span></a>
+      <a class="button" href="./territorialio.html"><img class="icon" src="./thumbnails/territorialio.jpg" alt="Territorial.io" width="320" height="180" loading="lazy"><span>Play Territorial.io!</span></a>
+      <a class="button" href="./theimpossiblequiz.html"><img class="icon" src="./thumbnails/impossible-quiz.png" alt="The Impossible Quiz" width="320" height="180" loading="lazy"><span>Play The Impossible Quiz!</span></a>
+      <a class="button" href="./theimpossiblequiz2.html"><img class="icon" src="./thumbnails/impossible-quiz-2.jpg" alt="The Impossible Quiz 2" width="320" height="180" loading="lazy"><span>Play The Impossible Quiz 2!</span></a>
+      <a class="button" href="./thereisnogame.html"><img class="icon" src="./thumbnails/there-is-no-game.png" alt="There is no game" width="320" height="180" loading="lazy"><span>Play There is no game!</span></a>
+      <a class="button" href="./tunnelrush.html"><img class="icon" src="./thumbnails/tunnel-rush.jpg" alt="Tunnel Rush" width="320" height="180" loading="lazy"><span>Play Tunnel rush!</span></a>
+      <a class="button" href="./newgames/badpiggies.html"><img class="icon" src="./thumbnails/bad-piggies.png" alt="Bad Piggies" width="320" height="180" loading="lazy"><span>Play Bad Piggies!</span></a>
+      <a class="button" href="./newgames/basketrandom.html"><img class="icon" src="./thumbnails/basket-random.jpg" alt="Basket Random" width="320" height="180" loading="lazy"><span>Play Basket Random!</span></a>
+      <a class="button" href="./newgames/bloxorz.html"><img class="icon" src="./thumbnails/bloxorz.jpg" alt="Bloxorz" width="320" height="180" loading="lazy"><span>Play Bloxorz!</span></a>
+      <a class="button" href="./newgames/bouncymotors.html"><img class="icon" src="./thumbnails/bouncy-motors.png" alt="Bouncy Motors" width="320" height="180" loading="lazy"><span>Play Bouncy Motors!</span></a>
+      <a class="button" href="./newgames/boxingrandom.htm"><img class="icon" src="./thumbnails/boxing-random.jpg" alt="Boxing Random" width="320" height="180" loading="lazy"><span>Play Boxing Random!</span></a>
+      <a class="button" href="./newgames/cardrawing.html"><img class="icon" src="./thumbnails/car-drawing.png" alt="Car Drawing" width="320" height="180" loading="lazy"><span>Play Car Drawing!</span></a>
+      <a class="button" href="./newgames/crazycars.html"><img class="icon" src="./thumbnails/crazy-cars.jpg" alt="Crazy Cars" width="320" height="180" loading="lazy"><span>Play Crazy Cars!</span></a>
+      <a class="button" href="./newgames/crazycattle3D.html"><img class="icon" src="./thumbnails/crazy-cattle-3d.png" alt="Crazy Cattle 3D" width="320" height="180" loading="lazy"><span>Play Crazy Cattle 3D!</span></a>
+      <a class="button" href="./newgames/driftboss.htm"><img class="icon" src="./thumbnails/drift-boss.png" alt="Drift Boss" width="320" height="180" loading="lazy"><span>Play Drift Boss!</span></a>
+      <a class="button" href="./newgames/ducklife.html"><img class="icon" src="./thumbnails/duck-life.png" alt="Duck Life 1" width="320" height="180" loading="lazy"><span>Play Duck life 1!</span></a>
+      <a class="button" href="./newgames/ducklife2.html"><img class="icon" src="./thumbnails/duck-life.png" alt="Duck Life 2" width="320" height="180" loading="lazy"><span>Play Duck life 2!</span></a>
+      <a class="button" href="./newgames/ducklife3.html"><img class="icon" src="./thumbnails/duck-life.png" alt="Duck Life 3" width="320" height="180" loading="lazy"><span>Play Duck life 3!</span></a>
+      <a class="button" href="./newgames/ducklife4.html"><img class="icon" src="./thumbnails/duck-life.png" alt="Duck Life 4" width="320" height="180" loading="lazy"><span>Play Duck life 4!</span></a>
+      <a class="button" href="./newgames/ducklife5.html"><img class="icon" src="./thumbnails/duck-life.png" alt="Duck Life 5" width="320" height="180" loading="lazy"><span>Play Duck life 5!</span></a>
+      <a class="button" href="./newgames/plonky.html"><img class="icon" src="./thumbnails/plonky.png" alt="Plonky" width="320" height="180" loading="lazy"><span>Play Plonky!</span></a>
+      <a class="button" href="./2048/index.html"><img class="icon" src="./thumbnails/2048.png" alt="2048" width="320" height="180" loading="lazy"><span>Play 2048!</span></a>
+      <a class="button" href="./hextris-gh-pages/index.html"><img class="icon" src="./thumbnails/hextris.png" alt="Hextris" width="320" height="180" loading="lazy"><span>Play Hextris!</span></a>
+    </div>
+
+<div style="color:#fff; font-family:sans-serif; font-size:13px; padding:10px 14px; text-align:center; line-height:1.6;">
+  POLYTRACK
+  <br>
+  Original game by 
+  <a href="https://kodub.itch.io/polytrack" target="_blank" rel="noopener" style="color:#4da6ff; margin:0 6px;">Kodub . com (itch . io)</a> 
+  &bull; 
+  Play the official version on 
+  <a href="https://www.crazygames.com/game/polytrack" target="_blank" rel="noopener" style="color:#4da6ff; margin:0 6px;">CrazyGames</a>
+  <br>
+  <em>Disclaimer: This is an unofficial version and is not affiliated with, endorsed by, or sponsored by Kodub . com, CrazyGames, Poki, or itch . io.</em>
 </div>
-
-<p style="text-align: center; color: #ffffff; font-family: sans-serif; font-size: 14px; margin: 16px 0;">
-  PolyTrack created by <a href="https://itch.io" target="_blank" rel="noopener" style="color: #4da6ff;">Kodub</a>
-</p>
-<button id="shareBtn" onclick="copySiteLink()" style="padding: 8px 14px; border-radius: 6px; border: none; background: #2563eb; color: white; font-weight: bold; cursor: pointer;">
-  Share Site
-</button>
-
-<script>
-function copySiteLink() {
-  const btn = document.getElementById('shareBtn');
-  const cleanUrl = "https" + "://crashvqurt." + "github.io" + "/the";
-  
-  navigator.clipboard.writeText(cleanUrl).then(() => {
-    btn.innerText = 'Link Copied!';
-    btn.style.background = '#16a34a';
-    
-    // Optional: Track shares in your Google Analytics
-    if (typeof gtag === 'function') {
-      gtag('event', 'share_link_copied');
-    }
-
-    setTimeout(() => {
-      btn.innerText = 'Share Site';
-      btn.style.background = '#2563eb';
-    }, 2000);
-  });
-}
-</script>
-
+    <button id="shareBtn" onclick="copySiteLink()" style="padding: 8px 14px; border-radius: 6px; border: none; background: #2563eb; color: white; font-weight: bold; cursor: pointer;">
+      Share Site
+    </button>
 
     <script>
-        function filterGames() {
-            // Get what the user typed and change it to lowercase
-            let input = document.getElementById('searchBar').value.toLowerCase();
-            
-            // Get all the buttons inside the grid
-            let grid = document.getElementById('gamesGrid');
-            let buttons = grid.getElementsByClassName('button');
+      function copySiteLink() {
+        const btn = document.getElementById('shareBtn');
+        const cleanUrl = "https" + "://crashvqurt." + "github.io" + "/the";
+        navigator.clipboard.writeText(cleanUrl).then(() => {
+          btn.innerText = 'Link Copied!';
+          btn.style.background = '#16a34a';
+          // Optional: Track shares in your Google Analytics
+          if (typeof gtag === 'function') {
+            gtag('event', 'share_link_copied');
+          }
+          setTimeout(() => {
+            btn.innerText = 'Share Site';
+            btn.style.background = '#2563eb';
+          }, 2000);
+        });
+      }
+    </script>
 
-            // Loop through every single button
-            for (let i = 0; i < buttons.length; i++) {
-                let buttonText = buttons[i].textContent || buttons[i].innerText;
-                
-                // If the text matches the search input, show it. Otherwise, hide it.
-                if (buttonText.toLowerCase().includes(input)) {
-                    buttons[i].style.display = "";
-                } else {
-                    buttons[i].style.display = "none";
-                }
-            }
+    <script>
+      function filterGames() {
+        // Get what the user typed and change it to lowercase
+        let input = document.getElementById('searchBar').value.toLowerCase();
+        // Get all the buttons inside the grid
+        let grid = document.getElementById('gamesGrid');
+        let buttons = grid.getElementsByClassName('button');
+        // Loop through every single button
+        for (let i = 0; i < buttons.length; i++) {
+          let buttonText = buttons[i].textContent || buttons[i].innerText;
+          // If the text matches the search input, show it. Otherwise, hide it.
+          if (buttonText.toLowerCase().includes(input)) {
+            buttons[i].style.display = "";
+          } else {
+            buttons[i].style.display = "none";
+          }
         }
+      }
     </script>
     <script>
-  (function () {
-    const STORAGE_KEY = "crashvqurt_recent_games";
-    const MAX_RECENT = 3;
-    const recentSection = document.getElementById("recentSection");
-    const recentGrid = document.getElementById("recentGrid");
-    const mainButtons = document.querySelectorAll("#gamesGrid a.button");
+      (function() {
+        const STORAGE_KEY = "crashvqurt_recent_games";
+        const MAX_RECENT = 3;
+        const recentSection = document.getElementById("recentSection");
+        const recentGrid = document.getElementById("recentGrid");
+        const mainButtons = document.querySelectorAll("#gamesGrid a.button");
 
-    function renderRecent() {
-      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-      if (saved.length === 0) {
-        recentSection.style.display = "none";
-        return;
-      }
+        function renderRecent() {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+          if (saved.length === 0) {
+            recentSection.style.display = "none";
+            return;
+          }
+          recentGrid.innerHTML = "";
+          saved.forEach((game) => {
+            const link = document.createElement("a");
+            link.className = "button";
+            link.href = game.href;
+            // Re-add the thumbnail if it exists
+            if (game.img) {
+              const img = document.createElement("img");
+              img.src = game.img;
+              img.alt = game.title;
+              img.width = 320;
+              img.height = 180;
+              link.appendChild(img);
+            }
+            const titleSpan = document.createElement("span");
+            titleSpan.textContent = game.title;
+            link.appendChild(titleSpan);
+            recentGrid.appendChild(link);
+          });
+          recentSection.style.display = "block";
+        }
+        mainButtons.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const clone = btn.cloneNode(true);
+            clone.querySelectorAll(".badge").forEach((b) => b.remove());
+            const imgEl = btn.querySelector("img");
+            const imgSrc = imgEl ? imgEl.getAttribute("src") : "";
+            const cleanTitle = clone.textContent.trim();
+            const href = btn.getAttribute("href");
+            let saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+            saved = saved.filter((item) => item.href !== href);
+            saved.unshift({
+              title: cleanTitle,
+              href: href,
+              img: imgSrc
+            });
+            saved = saved.slice(0, MAX_RECENT);
+            localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
+          });
+        });
+        renderRecent();
+      })();
+    </script>
 
-      recentGrid.innerHTML = "";
-      saved.forEach((game) => {
-        const link = document.createElement("a");
-        link.className = "button";
-        link.href = game.href;
-        link.textContent = game.title;
-        recentGrid.appendChild(link);
-      });
-
-      recentSection.style.display = "block";
-    }
-
-    mainButtons.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        // Clone the button and remove any HOT/NEW badge text so the title stays clean
-        const clone = btn.cloneNode(true);
-        clone.querySelectorAll(".badge").forEach((b) => b.remove());
-        const cleanTitle = clone.textContent.trim();
-        const href = btn.getAttribute("href");
-
-        let saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-        // Remove if already in list so it moves to the front
-        saved = saved.filter((item) => item.href !== href);
-        saved.unshift({ title: cleanTitle, href: href });
-        saved = saved.slice(0, MAX_RECENT);
-
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-      });
-    });
-
-    renderRecent();
-  })();
+  <script>
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('./sw.js');
+  }
 </script>
-
-
-</body></html>
+</body>
+</html>
