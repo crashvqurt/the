@@ -1,4 +1,4 @@
-const CACHE_NAME = 'games-cache-v5'; // Change this version when you update a game
+const CACHE_NAME = 'games-cache-v6'; // Change this version when you update a game
 
 self.addEventListener('install', (event) => {
   self.skipWaiting(); // Forces the new Service Worker to activate immediately
